@@ -25,5 +25,5 @@ For my latest game jam, I decided I wanted to challenge myself a bit more and tr
 
 You can find it on my itch profile page and try it out : https://minamouse.itch.io/
 
-<img width="623" height="352" alt="the_spring_festival" src="https://github.com/user-attachments/assets/d81efb2e-9440-4006-9525-574b5ed9dc0c" />
-<img width="623" height="352" alt="dear_tree" src="https://github.com/user-attachments/assets/3ccd9c9f-bf3a-42f1-b24c-cf124eb1f7aa" />
+<img width="400" height="225" alt="the_spring_festival" src="https://github.com/user-attachments/assets/d81efb2e-9440-4006-9525-574b5ed9dc0c" />
+<img width="400" height="225" alt="dear_tree" src="https://github.com/user-attachments/assets/3ccd9c9f-bf3a-42f1-b24c-cf124eb1f7aa" />
